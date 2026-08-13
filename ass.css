@@ -1,0 +1,41 @@
+body{
+    background-color: yellowgreen;
+    margin: 0%;
+    padding: 0%;
+}
+.GENTLE{
+    height: 600px;
+    width: 350px;
+    background-color: white;
+    margin: 50px auto;
+    padding: 20px 25px;
+    border: 1px solid black;
+    border-radius: 15px;
+    box-shadow: 10px 10px 7px black;
+}
+button{
+    display: block;
+    background-color: yellow;
+    border:none;
+    border-radius:10px;
+    padding:10px
+}
+.GENTLE img{
+    height: 150px;
+    width: 350px;
+}
+.MAIN img{
+    height: 60px;
+    width: 70px;
+    border-radius: 15px;
+}
+p{
+    color:blue;
+}
+h3{
+    color: yellowgreen;
+}
+
+.Container{
+    
+}
